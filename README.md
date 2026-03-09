@@ -1,0 +1,2 @@
+# learngit
+for educational purposes 
